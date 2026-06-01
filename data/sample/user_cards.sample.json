@@ -1,0 +1,44 @@
+[
+  {
+    "case_id": "sample-case-001",
+    "user_id": "sample-case-001",
+    "case_type": "single",
+    "difficulty": "medium",
+    "difficulty_factors": ["single_acceptable_resource", "zipcode_location"],
+    "traits": [],
+    "opening": "I'm looking for help with groceries in ZIP code 46000.",
+    "persona": "I'm a resident of Exampleville.",
+    "location": {
+      "county": "EXAMPLE",
+      "city": "Exampleville",
+      "state": "IN",
+      "zipcode": "46000"
+    },
+    "location_requirement": {
+      "zipcodes": ["46000"]
+    },
+    "needs": [
+      {
+        "need_id": "need_1",
+        "need_summary": "I need groceries from a local food pantry.",
+        "service_tracks": ["direct_food"],
+        "food_service_types": ["food_pantry_groceries"],
+        "eligibility_tags": ["resident_area"],
+        "schedule": {"day": "mon", "time": "morning"},
+        "available_documents": ["photo_id"]
+      }
+    ],
+    "acceptable_resource_ids": ["sample-1001-food-pantry"],
+    "acceptable_resources": [
+      {
+        "resource_id": "sample-1001-food-pantry",
+        "service_name": "Food Pantry",
+        "agency_name": "Example Food Agency",
+        "food_service_types": ["food_pantry_groceries"],
+        "eligibility_tags": ["resident_area"],
+        "intake_methods": ["walk_in"],
+        "document_requirements": ["photo_id"]
+      }
+    ]
+  }
+]

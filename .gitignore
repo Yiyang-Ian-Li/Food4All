@@ -1,0 +1,22 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+.env
+.venv/
+venv/
+experiments/
+tests/
+paper/
+main.py
+playground.py
+scripts/demo_search.py
+
+# Real Indiana 211-derived data is not included in the public release.
+data/source/*.csv
+data/source/*.json
+data/processed/*
+data/benchmark/*
+!data/source/INDIANA211_README.md
+!data/sample/
+!data/sample/**

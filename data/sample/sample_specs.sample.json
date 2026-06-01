@@ -1,0 +1,20 @@
+[
+  {
+    "sample_id": "sample-case-001__normal",
+    "case_id": "sample-case-001",
+    "case_type": "single",
+    "difficulty": "medium",
+    "difficulty_factors": ["single_acceptable_resource", "zipcode_location"],
+    "trait": "normal",
+    "traits": ["normal"]
+  },
+  {
+    "sample_id": "sample-case-001__incomplete_answer",
+    "case_id": "sample-case-001",
+    "case_type": "single",
+    "difficulty": "medium",
+    "difficulty_factors": ["single_acceptable_resource", "zipcode_location"],
+    "trait": "incomplete_answer",
+    "traits": ["incomplete_answer"]
+  }
+]

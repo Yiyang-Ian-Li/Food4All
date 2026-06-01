@@ -1,0 +1,11 @@
+[project]
+name = "food4all"
+version = "0.1.0"
+description = "Food-focused Indiana 211 resource project"
+requires-python = ">=3.9"
+dependencies = [
+    "openai>=1.0.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
